@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+    outline: none;
+    list-style: none;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container .tasksBox{
+    max-width: 550px;
+    background-color: #0D0714;
+    padding: 40px 80px;
+    border-radius: 10px;
+}
+
+.tasksBox .taskInp{
+    width: 300px;
+    padding: 7px 14px;
+    background-color: transparent;
+    color: #777;
+    font-size: 16px;
+    border: 1px solid #9E78CF;
+    border-radius: 7px;
+}
+
+.tasksBox #taskBtn{
+    width: 35px;
+    height: 35px;
+    padding: 7px;
+    background-color: #9E78CF;
+    color: #fff;
+    border: 1px solid #0D0714;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.tasksBox .toDo{
+    color: #fff;
+    margin-top: 20px;
+}
+
+.tasksBox .tasks{
+    margin: 20px 10px;
+}
+
+.tasksBox .tasks .task{
+    color: #9E78CF;
+    padding: 3px 0;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.tasksBox .tasks .task.checked{
+    text-decoration: line-through;
+    color: #9e78cfd2;
+}
+
+.fa-check,
+.fa-trash{
+    margin-left: 10px;
+    cursor: pointer;
+}
